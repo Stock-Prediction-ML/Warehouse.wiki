@@ -1,28 +1,26 @@
-# Planning
-
 Plan details for the project
 
-## Data Collection/Ingestion
+# Data Collection/Ingestion
 
 * Use NiFi on a EC2 instance to collect the data.
 * As data is gathered, it will be stored locally, as buffer, then batch uploaded to AWS (S3).
 
 **TODO**: Add diagram showing this
 
-### Data Sources
+## Data Sources
 
 - [ ] [Twitter](https://developer.twitter.com/en/docs)
 - [ ] [StockNewsAPI](https://stocknewsapi.com/)
 - [ ] [AlphaVantage](https://www.alphavantage.co/)
 - [ ] Reddit
 
-### Source Details
+## Source Details
 
 * Twitter - Collect daily tweets from notable finance related accounts such as `@jimcramer`
 * StockNewsAPI - Provides pre-labeled news stories
 * AlphaVantage - The stock data source
 
-#### Twitter Details
+### Twitter Details
 
 * Twitter
   * Scrape tweets from handles daily
@@ -39,45 +37,45 @@ Plan details for the project
     * emojis
   * Push results to an S3 bucket
 
-## Storage
+# Storage
 
 Data will be stored in an amazon S3 bucket for long term storage. 
 S3 buckets can be easily integrated with other AWS tools such as EMR. 
 The datalake will be setup on-demand with Amazon EMR and Hive.
 
-## WareHouse Logical Design
+# WareHouse Logical Design
 
 A star schema will be used. 
 Should consider providing schemas multiple levels of normalization.
 
 **TODO**: Add schema concept
 
-### Fact Table
+## Fact Table
 
 The facts will be Timestamp + Symbol.
 The Timestamp will be controlled by the intraday stock sampling frequency.
 
-### Dimensions
+## Dimensions
 
 The dimension of the fact table.
 
-#### Stock
+### Stock
 
 **TODO**
 
-#### Twitter
+### Twitter
 
 **TODO**
 
-#### News
+### News
 
 **TODO**
 
-#### Reddit
+### Reddit
 
 **TODO**
 
-## Other Ideas
+# Other Ideas
 
 * Scrape with multiple agents
 * Bring in data from other sources
