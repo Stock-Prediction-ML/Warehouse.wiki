@@ -1,0 +1,2 @@
+A [getting started example](https://www.nifi.rocks/getting-started-with-apache-nifi/) using the GetHTTP processor.
+The GetHTTP processor could potentially be used to get annotated stock new from the stocknewsapi.
