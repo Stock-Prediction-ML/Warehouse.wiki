@@ -12,3 +12,5 @@ The [ExecuteScript Processor](https://www.nifi.rocks/using-the-executescript-pro
 A description of [scheduling and NiFi](https://medium.com/@ben2460/nifi-scheduling-a522a1c9e740).
 
 [Deploying a template](https://github.com/hermannpencole/nifi-config).
+
+[Connect and Import data from any REST API in Apache Nifi](https://www.progress.com/tutorials/jdbc/connect-and-import-data-from-any-rest-api-in-apache-nifi)
