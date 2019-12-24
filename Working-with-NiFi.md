@@ -14,3 +14,5 @@ A description of [scheduling and NiFi](https://medium.com/@ben2460/nifi-scheduli
 [Deploying a template](https://github.com/hermannpencole/nifi-config).
 
 [Connect and Import data from any REST API in Apache Nifi](https://www.progress.com/tutorials/jdbc/connect-and-import-data-from-any-rest-api-in-apache-nifi)
+
+[Processing Real-Time Social Media (Twitter) with Apache NiFi 1.6 - Simple](https://community.cloudera.com/t5/Community-Articles/Processing-Real-Time-Social-Media-Twitter-with-Apache-NiFi-1/ta-p/248354)
