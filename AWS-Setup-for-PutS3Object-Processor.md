@@ -38,3 +38,4 @@ Instructions to create credentials for NiFi access to S3.
 #### References
 
 1. [Moving Data to S3 with Apache NiFi](https://cloudacademy.com/blog/moving-data-to-s3-with-apache-nifi/)
+2. [Multiple Twitter Streams with term filtering in NiFi](https://community.cloudera.com/t5/Community-Articles/Creating-a-Process-Group-for-Twitter-Data-in-NiFi/ta-p/247604)
